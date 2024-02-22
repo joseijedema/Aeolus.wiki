@@ -1,4 +1,5 @@
 Signing-up will automatically provide you with a free trial license for all features.
+
 To sign-up, select User -> Login/ Sign-up in the toolbar.
 
 ![image](https://github.com/joseijedema/testing/assets/159431848/7906fde8-c088-4d29-9e26-c6972a98bbf6)
