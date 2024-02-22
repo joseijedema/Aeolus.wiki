@@ -15,3 +15,13 @@ As you can see, the GUI always starts with a pre-defined simple wing model and a
 To start modelling, make sure the Model Tree is selected in the Tree Panel.
 
 ![image](https://github.com/joseijedema/testing/assets/159431848/605ed018-c913-45a8-bc32-32d6a095943f)
+
+
+### Click on Discretization in the Model Tree
+The discretization of the wing surface is controlled by the number of so-called panels and their distribution on the wing surface, both in chord-wise and span-wise direction. From a fidelity point of view, it is preferred to have a high panel density at regions of large pressure gradients. In the same way, less panels can be used in regions of small pressure gradients to save computational time. The Discretization panel helps you setup the surface mesh.
+
+
+***
+
+
+# 4.2 Unlocking all features – How to get a free trial license?
