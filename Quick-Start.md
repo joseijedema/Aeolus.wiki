@@ -4,10 +4,12 @@ Let us consider a forward-swept wing inspired from NASA’s General Aviation Pro
 
 ![image](https://github.com/joseijedema/testing/assets/159431848/94eeb346-4560-47fe-8071-851f2a86e26d)
 
-Launch Aeolus ASP using the Desktop shortcut
+**Launch Aeolus ASP using the Desktop shortcut**
 
 ![image](https://github.com/joseijedema/testing/assets/159431848/b2bd76a7-13f7-4599-bc6c-4e974d7c9feb)
 
+## Aeolus' graphical user interface (GUI) 
+The graphical user interface (GUI) consists of the following elements:
 
 ***
 
@@ -24,4 +26,5 @@ The discretization of the wing surface is controlled by the number of so-called 
 ***
 
 
-# 4.2 Unlocking all features – How to get a free trial license?
+# Unlocking all features – How to get a free trial license?
+# Switching between Aircraft and Propeller mode
