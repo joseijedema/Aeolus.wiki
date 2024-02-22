@@ -24,5 +24,5 @@ The discretization of the wing surface is controlled by the number of so-called 
 ***
 
 
-# Unlocking all features – How to get a free trial license?
+
 # Switching between Aircraft and Propeller mode
