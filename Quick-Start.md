@@ -1,4 +1,4 @@
-# about installation
+# Installation
 
 Download the Installer from the Aeolus website
 
@@ -8,6 +8,10 @@ https://www.aeolus-aero.com/asp/download/
 ![image](https://github.com/joseijedema/testing/assets/159431848/5f2302ea-a8a8-4f8e-8d30-1bd35d682bbe)
 
 3. Find the Aeolus ASP icon on your desktop to start
+
+
+
+***
 
 # A first analysis
 
@@ -37,3 +41,5 @@ The discretization of the wing surface is controlled by the number of so-called 
 
 
 # Switching between Aircraft and Propeller mode
+
+
