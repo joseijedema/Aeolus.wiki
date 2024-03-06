@@ -4,10 +4,11 @@ Use the Result Tree to access all results from the analysis, parameter studies, 
 
 |WING RESULT TREE|PROPELLER RESULT TREE|
 |---|---|
-|![image](https://github.com/joseijedema/testing/assets/159431848/42241ad7-b9e2-4be9-b733-1058c38cfb67)|![image](https://github.com/joseijedema/testing/assets/159431848/3e4a00f8-8d05-4c78-8452-002f6d101a41)|
+|![image](https://github.com/joseijedema/Aeolus/assets/159431848/7156a42f-3bbc-4c45-8d65-caa22f8d54a9)|![image](https://github.com/joseijedema/Aeolus/assets/159431848/884f2a8e-469a-4c1b-88c2-265c32c4aabd)|
 
 
-## AIRCRAFT SUMMARY / PROPELLER SUMMARY
+## Aircraft summary / propeller summary
+
 
 ![image](https://github.com/joseijedema/testing/assets/159431848/2f68032b-9294-415f-ae15-894c56ab1af1)
 
